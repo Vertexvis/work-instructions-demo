@@ -1,4 +1,4 @@
-FROM node:20-alpine AS base
+FROM node:25-alpine AS base
 
 RUN addgroup -g 1001 -S nodejs && \
 	adduser -u 1001 -g 1001 -S nextjs 
